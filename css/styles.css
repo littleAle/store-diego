@@ -217,6 +217,17 @@ h1 em, h2 em {
   background: #272B29;
 }
 
+.btn-instagram {
+  background: linear-gradient(135deg, #9B2226 0%, #C13584 100%);
+  color: #FFFFFF;
+  padding: 9px 15px;
+  font-size: 0.85rem;
+}
+
+.btn-instagram:hover {
+  opacity: 0.92;
+}
+
 .btn-gold {
   background: var(--gold);
   color: var(--pine-dark);
@@ -361,16 +372,7 @@ h1 em, h2 em {
   justify-content: center;
   overflow: hidden;
 }
-.btn-instagram {
-  background: linear-gradient(135deg, #9B2226 0%, #C13584 100%);
-  color: #FFFFFF;
-  padding: 9px 15px;
-  font-size: 0.85rem;
-}
 
-.btn-instagram:hover {
-  opacity: 0.92;
-}
 .showcase-img-wrap img {
   width: auto;
   height: 100%;
@@ -487,6 +489,10 @@ h1 em, h2 em {
 .card-media {
   position: relative;
   height: 310px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  background: transparent;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -501,6 +507,11 @@ h1 em, h2 em {
   height: auto;
   display: block;
   object-fit: contain;
+  transition: transform 0.35s ease;
+}
+
+.product-card:hover .card-media img {
+  transform: scale(1.05);
 }
 
 .card-badge {
@@ -1040,25 +1051,52 @@ h1 em, h2 em {
 
   .menu-toggle {
     display: grid;
+    width: 34px;
+    height: 34px;
+  }
+
+  .brand {
+    gap: 8px;
+    flex: 1;
+    overflow: hidden;
+  }
+
+  .brand-avatar {
+    width: 36px;
+    height: 36px;
+  }
+
+  .brand-text {
+    overflow: hidden;
   }
 
   .brand-text strong {
-    font-size: 0.92rem;
+    font-size: 0.85rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .brand-text small {
-    font-size: 0.62rem;
+    font-size: 0.6rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .nav-actions {
+    gap: 6px;
   }
 
   .btn-tiktok span,
+  .btn-instagram span,
   .btn-gold span {
     display: none;
   }
 
   .btn-tiktok,
+  .btn-instagram,
   .btn-gold {
-    width: 38px;
-    height: 38px;
+    width: 34px;
+    height: 34px;
     padding: 0;
     border-radius: 50%;
   }
@@ -1073,23 +1111,7 @@ h1 em, h2 em {
     grid-template-columns: 1fr;
   }
 
-  .carousel-main {
-    height: 380px;
-  }
-
   .detail-actions {
     flex-direction: column;
   }
-}
-/* Zoom suave al pasar el cursor en imágenes de producto y carrusel */
-.showcase-img-wrap img,
-.card-media img,
-.carousel-stage img {
-  transition: transform 0.35s ease;
-}
-
-.showcase-card:hover .showcase-img-wrap img,
-.product-card:hover .card-media img,
-.carousel-main:hover .carousel-stage img {
-  transform: scale(1.06);
 }
