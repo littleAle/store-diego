@@ -234,7 +234,7 @@ function seleccionarPack(cantidad) {
   document.getElementById("pack2Btn").classList.toggle("active", cantidad === 2);
 
   const texto = encodeURIComponent(
-    `Hola Mochi Amor Pe, quiero pedir:
+    `Hola quiero pedir:
 • Modelo: *${p.nombre}*
 • Cantidad: *${
       cantidad === 1 ? "1 unidad" : "Pack Dúo (2 unidades)"
