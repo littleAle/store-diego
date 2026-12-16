@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stanley Store Perú | Navidad 2026 · ComprayAhorra con Diego</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Barra superior navideña -->
+  <div class="top-bar">
+    🎄 Navidad 2026 · Envíos gratis en Lima (sujeto a disponibilidad) · Envíos a provincias por Shalom y Olva Curier ✨
+  </div>
+
+  <!-- Navegación -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="brand" onclick="cerrarDetalle()">
+        <img src="assets/img/icono-diego.png" alt="Stanley Store Perú" class="brand-avatar" />
+         <div class="brand-text">
+          <strong>Stanley Store Perú</strong>
+          <small>ComprayAhorra con Diego</small>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#catalogo" onclick="cerrarDetalle(); toggleMenu(false)">Catálogo</a>
+        <a href="#proximamente" onclick="cerrarDetalle(); toggleMenu(false)">Próximamente</a>
+        <a href="#beneficios" onclick="cerrarDetalle(); toggleMenu(false)">Calidad</a>
+        <a href="#como-comprar" onclick="cerrarDetalle(); toggleMenu(false)">Cómo Comprar</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://www.tiktok.com/@comprayahorracondiego?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" class="btn btn-tiktok" aria-label="TikTok">
+          <svg class="wa-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+          </svg>
+          <span>TikTok</span>
+        </a>
+        <a href="https://www.instagram.com/comprayahorracondiego" target="_blank" rel="noopener noreferrer" class="btn btn-instagram" aria-label="Instagram">
+          <svg class="wa-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+           <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+          </svg>
+          <span>Instagram</span>
+        </a>
+
+        <a href="https://wa.me/51907813161?text=Hola%20quisiera%20cotizar%20un%20termo%20Stanley%2040%20oz%20para%20Navidad" target="_blank" rel="noopener noreferrer" class="btn btn-gold" aria-label="WhatsApp">
+          <svg class="wa-icon" viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.02c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.83-4.2-4.98-4.4-.15-.2-1.19-1.58-1.19-3.02 0-1.44.75-2.15 1.02-2.44.27-.29.59-.36.79-.36.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.19.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.07.12.07.72-.17 1.4z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+        
+
+        <button class="menu-toggle" onclick="toggleMenu()" aria-label="Menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- VISTA PRINCIPAL (HOME) -->
+  <main id="vistaPrincipal">
+    <!-- Hero Navideño -->
+    <section id="inicio" class="hero">
+      <div class="snowflakes" aria-hidden="true">
+        <span>❄</span><span>✦</span><span>❄</span><span>✦</span><span>❄</span><span>✦</span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="pill-badge">🎄 EDICIÓN NAVIDAD 2026 · 100% ORIGINALES</span>
+          <h1>El regalo perfecto bajo el árbol, <em>pieza por pieza</em></h1>
+          <p>
+            Sorprende esta Navidad con los termos <strong>Stanley Quencher H2.0 FlowState™ de 40 oz</strong>. Acero inoxidable térmico listo para regalar, con entrega en Lima y envíos a todo el Perú.
+          </p>
+          <div class="hero-cta">
+            <a href="#catalogo" class="btn btn-primary">Ver Catálogo Navideño</a>
+            <a href="#proximamente" class="btn btn-outline">Nuevos Colores 🔒</a>
+          </div>
+          <div class="hero-trust">
+            <span>✓ Pago con Yape / Plin</span>
+            <span>✓ Delivery gratis en Lima*</span>
+            <span>✓ Shalom y Olva Curier</span>
+          </div>
+        </div>
+
+        <div class="hero-showcase" onclick="abrirProducto('peonia')">
+          <div class="showcase-card">
+            <span class="tag-float">🎁 Más pedido para regalo</span>
+            <div class="showcase-img-wrap" id="heroPreviewImg"></div>
+            <div class="showcase-footer">
+              <div>
+                <small>EDICIÓN CON CAJA ORIGINAL</small>
+                <strong>Stanley Peonia 40 oz</strong>
+              </div>
+              <span class="price-pill">S/ 200 <del>S/ 250</del></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo Disponible (Se llena dinámicamente desde js/productos.js) -->
+    <section id="catalogo" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">STOCK DISPONIBLE PARA ENTREGA INMEDIATA</span>
+          <h2>Elige tu <em>Stanley ideal</em></h2>
+          <p>Haz clic en cualquier termo para ver el carrusel de fotos reales (cañita, tapa FlowState™, interior de acero y caja).</p>
+        </div>
+
+        <div class="products-grid" id="gridDisponibles"></div>
+      </div>
+    </section>
+
+    <!-- Próximamente Nuevos Colores (Se llena dinámicamente desde js/productos.js) -->
+    <section id="proximamente" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">PRÓXIMO INGRESO · RESERVA CON ANTICIPACIÓN</span>
+          <h2>Próximamente <em>nuevos colores</em></h2>
+          <p>Estamos trayendo nuevos tonos exclusivos en 40 oz. Separa el tuyo por WhatsApp antes de que lleguen.</p>
+        </div>
+
+        <div class="coming-grid" id="gridProximamente"></div>
+      </div>
+    </section>
+
+    <!-- Beneficios -->
+    <section id="beneficios" class="section">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">❄️</div>
+            <h3>Frío por 11 horas</h3>
+            <p>Aislamiento al vacío de doble pared que mantiene tus bebidas heladas.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">☕</div>
+            <h3>Caliente por 7 horas</h3>
+            <p>Ideal para café, infusiones o chocolate caliente sin que el exterior queme o sude.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h3>100% Original</h3>
+            <p>Acero inoxidable reciclado 18/8 libre de BPA, con grabado láser en la base y tapa FlowState™ de 3 posiciones.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🎁</div>
+            <h3>Listo para Regalar</h3>
+            <p>El modelo Peonia incluye caja original Stanley. Todos se entregan protegidos y listos para sorprender.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pasos de Compra -->
+    <section id="como-comprar" class="section section-dark">
+      <div class="container">
+        <div class="section-header light">
+          <span class="eyebrow">COMPRA RÁPIDA Y SEGURA</span>
+          <h2>Así de simple es <em>tener tu Stanley</em></h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3>Elige tu color</h3>
+            <p>Explora el catálogo, revisa sus detalles y selecciona 1 unidad o pack dúo.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3>Escríbenos al WhatsApp</h3>
+            <p>Con un clic se abre el chat con tu modelo y precio ya listos.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3>Coordina pago y envío</h3>
+            <p>Paga con Yape, Plin o transferencia. Delivery gratis en Lima (según cobertura) o envío por Shalom / Olva Curier.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- VISTA DETALLE DE PRODUCTO CON CARRUSEL -->
+  <section id="vistaDetalle" class="detail-view hidden">
+    <div class="container">
+      <div class="breadcrumb">
+        <button onclick="cerrarDetalle()" class="link-back">← Volver al catálogo</button>
+        <span>/</span>
+        <span>Quencher 40 oz</span>
+        <span>/</span>
+        <strong id="crumbNombre">Stanley Peonia</strong>
+      </div>
+
+      <div class="detail-grid">
+        <!-- Columna Izquierda: Carrusel de Fotos -->
+        <div class="carousel-box">
+          <div class="carousel-main" id="carouselMain">
+            <span class="badge-detail" id="detailBadge">Con Caja Original</span>
+            <button class="car-arrow prev" onclick="cambiarSlide(-1)" aria-label="Anterior">‹</button>
+            <div class="carousel-stage" id="carouselStage"></div>
+            <button class="car-arrow next" onclick="cambiarSlide(1)" aria-label="Siguiente">›</button>
+            <div class="carousel-caption" id="carouselCaption">Vista principal del termo 40 oz</div>
+          </div>
+          <div class="carousel-thumbs" id="carouselThumbs"></div>
+        </div>
+
+        <!-- Columna Derecha: Info y Compra -->
+        <div class="detail-info">
+          <span class="eyebrow" id="detailSub">EDICIÓN LIMITADA · CON CAJA</span>
+          <h1 id="detailTitulo">Stanley Peonia 40 oz</h1>
+          <p class="detail-tagline" id="detailTagline">El tono rosa más buscado, presentado en su caja original.</p>
+
+          <div class="detail-price-row">
+            <span class="detail-price" id="detailPrecio">S/ 200</span>
+            <del class="detail-old-price" id="detailPrecioAntes">S/ 250</del>
+            <span class="detail-unit" id="detailUnidad">1 unidad</span>
+          </div>
+
+          <p class="detail-desc" id="detailDesc"></p>
+
+          <!-- Selector de Colores -->
+          <div class="selector-group">
+            <label>Color: <strong id="selectedColorName">Peonia</strong></label>
+            <div class="color-dots" id="detailColorDots"></div>
+          </div>
+
+          <!-- Selector de Pack -->
+          <div class="selector-group">
+            <label>Elige tu pack</label>
+            <div class="pack-options" id="packOptions">
+              <button type="button" class="pack-btn active" onclick="seleccionarPack(1)" id="pack1Btn">
+                <small>1 unidad</small>
+                <strong id="pack1Price">S/ 200</strong>
+                <span>Precio oferta</span>
+              </button>
+              <button type="button" class="pack-btn" onclick="seleccionarPack(2)" id="pack2Btn">
+                <small>2 unidades (Dúo)</small>
+                <strong id="pack2Price">S/ 390</strong>
+                <span>Ahorras S/ 10</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="detail-actions">
+            <a id="btnPedirWhatsapp" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              <svg class="wa-icon" viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.02c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.66-.61-2.92-1.26-4.83-4.2-4.98-4.4-.15-.2-1.19-1.58-1.19-3.02 0-1.44.75-2.15 1.02-2.44.27-.29.59-.36.79-.36.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.83 2.03.9 2.18.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.4-.45.54-.15.15-.31.31-.13.61.18.3.78 1.29 1.68 2.09 1.16 1.03 2.13 1.35 2.43 1.5.3.15.48.13.66-.08.18-.2.76-.88.96-1.19.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.07.12.07.72-.17 1.4z"/>
+              </svg>
+              <span>Pedir por WhatsApp</span>
+            </a>
+            <button type="button" onclick="cerrarDetalle()" class="btn btn-outline">
+              Seguir viendo
+            </button>
+          </div>
+
+          <ul class="detail-specs">
+            <li><strong>Capacidad:</strong> 40 oz (1.18 Litros) · Entra en portavasos de auto</li>
+            <li><strong>Incluye:</strong> Termo acero 18/8 + Tapa FlowState™ + Cañita reutilizable original</li>
+            <li><strong>Entregas:</strong> Lima (delivery / punto de encuentro) y provincias (Shalom / Olva Curier)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Stanley Store Perú · ComprayAhorra con Diego</strong>
+        <p>Termos Stanley Quencher H2.0 40 oz 100% originales en Lima y envíos a todo el Perú.</p>
+      </div>
+      <div>
+        <strong>Medios de pago</strong>
+        <p>Yape · Plin · Transferencia BCP / Interbank</p>
+      </div>
+      <div>
+        <strong>Contacto y Redes</strong>
+        <p>WhatsApp: <a href="https://wa.me/51907813161" target="_blank" rel="noopener noreferrer">+51 907 813 161</a></p>
+        <p>TikTok: <a href="https://www.tiktok.com/@comprayahorracondiego?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer">@comprayahorracondiego</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Stanley Store Perú · Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <!-- Scripts separados por responsabilidad -->
+  <script src="js/productos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
